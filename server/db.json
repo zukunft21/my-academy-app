@@ -1,0 +1,151 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Kim Min-su",
+      "school": "Seoul High",
+      "grade": "10th",
+      "parentContact": "010-1234-5678",
+      "joinedDate": "2024-01-15",
+      "status": "Active"
+    },
+    {
+      "id": 2,
+      "name": "Lee Ji-won",
+      "school": "Gangnam Middle",
+      "grade": "8th",
+      "parentContact": "010-2345-6789",
+      "joinedDate": "2024-02-20",
+      "status": "Active"
+    },
+    {
+      "id": 3,
+      "name": "Park Jun-ho",
+      "school": "Seocho High",
+      "grade": "11th",
+      "parentContact": "010-3456-7890",
+      "joinedDate": "2024-03-10",
+      "status": "Paused"
+    },
+    {
+      "id": 4,
+      "name": "Choi Su-jin",
+      "school": "Bangbae Middle",
+      "grade": "9th",
+      "parentContact": "010-4567-8901",
+      "joinedDate": "2024-04-05",
+      "status": "Active"
+    },
+    {
+      "id": 5,
+      "name": "Jung Woo-sung",
+      "school": "Seoul High",
+      "grade": "12th",
+      "parentContact": "010-5678-9012",
+      "joinedDate": "2023-11-12",
+      "status": "Inactive"
+    },
+    {
+      "id": 6,
+      "name": "Kang Ha-neul",
+      "school": "Gangnam High",
+      "grade": "10th",
+      "parentContact": "010-6789-0123",
+      "joinedDate": "2024-05-01",
+      "status": "Active"
+    }
+  ],
+  "instructors": [
+    {
+      "id": 1,
+      "name": "Kim Chul-soo",
+      "subject": "Mathematics",
+      "phone": "010-1111-2222",
+      "email": "kim@academy.com",
+      "status": "Active",
+      "joinedDate": "2023-01-10"
+    },
+    {
+      "id": 2,
+      "name": "Lee Young-hee",
+      "subject": "English",
+      "phone": "010-3333-4444",
+      "email": "lee@academy.com",
+      "status": "Active",
+      "joinedDate": "2023-03-15"
+    },
+    {
+      "id": 3,
+      "name": "Park Ji-sung",
+      "subject": "Science",
+      "phone": "010-5555-6666",
+      "email": "park@academy.com",
+      "status": "On Leave",
+      "joinedDate": "2022-11-20"
+    }
+  ],
+  "payments": [
+    {
+      "id": 1,
+      "studentName": "Kim Min-su",
+      "amount": 250000,
+      "date": "2024-11-01",
+      "status": "Paid",
+      "method": "Credit Card"
+    },
+    {
+      "id": 2,
+      "studentName": "Lee Ji-won",
+      "amount": 200000,
+      "date": "2024-11-05",
+      "status": "Pending",
+      "method": "Bank Transfer"
+    },
+    {
+      "id": 3,
+      "studentName": "Park Jun-ho",
+      "amount": 300000,
+      "date": "2024-10-25",
+      "status": "Overdue",
+      "method": "Cash"
+    }
+  ],
+  "events": [
+    {
+      "start": "2025-11-25T18:00:00.000Z",
+      "end": "2025-11-25T19:00:00.000Z",
+      "title": "Math",
+      "instructor": "Jay",
+      "room": "123",
+      "color": "#3B82F6",
+      "id": 1764479725198
+    },
+    {
+      "start": "2025-11-27T18:30:00.000Z",
+      "end": "2025-11-27T19:30:00.000Z",
+      "title": "ㅁㅁ",
+      "instructor": "ㅁ",
+      "room": "ㅁ",
+      "color": "#3B82F6",
+      "id": 1764398963278
+    },
+    {
+      "id": 2,
+      "title": "English - Grammar",
+      "instructor": "Ms. Lee",
+      "room": "Room 102",
+      "start": "2025-11-24T16:00:00.000Z",
+      "end": "2025-11-24T17:30:00.000Z",
+      "resourceId": "instructor-2",
+      "color": "#10B981"
+    }
+  ],
+  "activities": [
+    "[11:00 p.m.] Deleted class: Math - Algebra",
+    "[10:54 p.m.] Updated class: English - Grammar",
+    "[10:49 p.m.] Added class: ㅁㅁ",
+    "[10:44 p.m.] Added new class: Science",
+    "[10:43 p.m.] Updated class: English - Grammar",
+    "[10:43 p.m.] Updated class: Math - Algebra"
+  ]
+}
